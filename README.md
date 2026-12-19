@@ -76,3 +76,4 @@ Vercel, auto-deploy from `main`. Set `GEMINI_API_KEY` in Project â†’ Settings â†
 - Notes over 8,000 characters are rejected rather than chunked.
 - No persistence by design (privacy); no export beyond Markdown copy.
 - Monitoring is Vercel logs + Vercel Analytics only; no alerting.
+
