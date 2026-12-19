@@ -1,0 +1,35 @@
+
+> actionpoint@1.0.0 coverage
+> vitest run --coverage
+
+
+ RUN  v2.1.2 /home/claude/actionpoint
+      Coverage enabled with v8
+
+ ✓ tests/route.test.js  (7 tests) 42ms
+ ✓ tests/ActionList.test.jsx  (6 tests) 189ms
+ ✓ tests/NotesForm.test.jsx  (5 tests) 406ms
+ ✓ tests/schema.test.js  (6 tests) 8ms
+ ✓ tests/fallback.test.js  (3 tests) 7ms
+
+ Test Files  5 passed (5)
+      Tests  27 passed (27)
+   Start at  16:52:13
+   Duration  6.03s (transform 282ms, setup 556ms, collect 764ms, tests 652ms, environment 2.00s, prepare 407ms)
+
+ % Coverage report from v8
+-------------------|---------|----------|---------|---------|-------------------
+File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-------------------|---------|----------|---------|---------|-------------------
+All files          |   99.25 |     89.1 |     100 |   99.25 |                   
+ app/api/extract   |     100 |    88.57 |     100 |     100 |                   
+  route.js         |     100 |    88.57 |     100 |     100 | 36,53,67          
+ components        |   98.13 |    89.18 |     100 |   98.13 |                   
+  ActionList.jsx   |   96.36 |    83.33 |     100 |   96.36 | 15-16             
+  NotesForm.jsx    |     100 |      100 |     100 |     100 |                   
+  StatusBanner.jsx |     100 |    77.77 |     100 |     100 | 9-10              
+ lib               |     100 |    89.65 |     100 |     100 |                   
+  fallback.js      |     100 |    81.25 |     100 |     100 | 21,26-30          
+  prompt.js        |     100 |      100 |     100 |     100 |                   
+  schema.js        |     100 |      100 |     100 |     100 |                   
+-------------------|---------|----------|---------|---------|-------------------

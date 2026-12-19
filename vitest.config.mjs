@@ -1,0 +1,17 @@
+import { defineConfig } from 'vitest/config';
+import react from '@vitejs/plugin-react';
+
+export default defineConfig({
+  plugins: [react()],
+  test: {
+    environment: 'jsdom',
+    setupFiles: ['./vitest.setup.js'],
+    globals: true,
+    include: ['tests/**/*.test.{js,jsx}'],
+    coverage: {
+      provider: 'v8',
+      include: ['components/**', 'lib/**', 'app/api/**'],
+      reporter: ['text', 'html'],
+    },
+  },
+});
