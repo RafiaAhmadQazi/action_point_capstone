@@ -76,3 +76,8 @@ Vercel, auto-deploy from `main`. Set `GEMINI_API_KEY` in Project â†’ Settings â†
 - No persistence by design (privacy); no export beyond Markdown copy.
 - Monitoring is Vercel logs + Vercel Analytics only; no alerting.
 
+## Audit results (live URL, 19 Dec 2026)
+
+- **Lighthouse (mobile):** Performance 89, Accessibility 100, Best Practices 96, SEO 100.
+- **axe DevTools (WCAG 2.1 AA), results page after "Use sample notes":** 0 issues (0 critical, 0 serious, 0 moderate, 0 minor).
+- **Improvement made after the audit:** the footer privacy line still said notes are sent to the Anthropic API, while the app uses Gemini by default. I corrected it to name the Google Gemini API so the privacy statement matches what the app actually does.
