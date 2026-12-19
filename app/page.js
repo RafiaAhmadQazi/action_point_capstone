@@ -49,7 +49,7 @@ export default function Home() {
         </>
       )}
       <footer>
-        <p>Notes are sent to the Anthropic API for processing and are not stored by this app.</p>
+       <p>Notes are sent to the Google Gemini API for processing and are not stored by this app.</p>
       </footer>
     </main>
   );
