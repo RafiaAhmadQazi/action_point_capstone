@@ -1,8 +1,7 @@
 # ActionPoint
 
 Paste messy meeting notes, get a clean list of **who does what, by when**, with priority. Built with Next.js and an LLM API (Gemini by default, Claude supported).
-
-**Live demo:** _<your Vercel URL>_
+**Live demo:** https://actionpoint-uh7u.vercel.app
 
 ## Quick start (under 5 minutes)
 
